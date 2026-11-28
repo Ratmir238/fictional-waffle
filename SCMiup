@@ -2,15 +2,15 @@
   "version": "0.0.1",
   "download_url": "https://github.com/Ratmir238/fictional-waffle/releases/download/3/M.rar",
   "version_p_v1": "0.0.1",
-  "download_url_p_v1": "null",
-
+  "download_url_p_v1": "v1_p",
+  "a": "b",
   "version_mi_pv2": "0.0.1",
-  "download_url_mi_v2": "null",
+  "download_url_mi_v2": "mi_v2",
   "version_p_pv2": "0.0.1",
-  "download_url_p_v2": "null",
-
+  "download_url_p_v2": "v2_p",
+  "a": "b",
   "version_mi_sm": "0.0.1",
-  "download_url_sm": "null",
+  "download_url_sm": "sm_mi",
   "version_p_sm": "0.0.1",
-  "download_url_sm": "null"
+  "download_url_sm": "sm_p"
 }
